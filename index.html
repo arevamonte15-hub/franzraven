@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Angel’s Digital</title>
+
+<!-- GOOGLE FONTS -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f4f4f4;
+  color: #444;
+}
+
+/* NAVIGATION */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #1f2a44;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+}
+
+nav h1 {
+  font-family: 'Playfair Display', serif;
+  color: #fff;
+  font-size: 22px;
+  letter-spacing: 1px;
+}
+
+nav a {
+  color: #ddd;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+nav a:hover { color: #fff; }
+
+/* HERO */
+.hero {
+  padding: 150px 40px 100px;
+  background: linear-gradient(to bottom, #ffffff, #e5e5e5);
+  text-align: center;
+}
+
+/* PROFILE PHOTO */
+.profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.profile img {
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 6px solid #fff;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.profile span {
+  margin-top: 12px;
+  font-family: 'Playfair Display', serif;
+  font-size: 14px;
+  color: #666;
+}
+
+.hero h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 40px;
+  color: #1f2a44;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: auto;
+  font-size: 15px;
+}
+
+/* SECTIONS */
+section {
+  padding: 80px 40px;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  text-align: center;
+  margin-bottom: 40px;
+  color: #3a3a3a;
+}
+
+/* CARD */
+.card {
+  background: #fff;
+  max-width: 900px;
+  margin: auto;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+/* TWO COLUMN */
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+@media (max-width: 768px) {
+  .split { grid-template-columns: 1fr; }
+}
+
+/* SLIDER */
+.slider {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 10px;
+}
+
+.slider::-webkit-scrollbar { display: none; }
+
+.slide {
+  min-width: 250px;
+  height: 250px;
+  border-radius: 18px;
+  position: relative;
+  overflow: hidden;
+  scroll-snap-align: center;
+  background: #ccc;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.caption {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  opacity: 0;
+  transition: 0.4s;
+}
+
+.slide:hover .caption { opacity: 1; }
+
+/* FOOTER */
+footer {
+  background: #1f2a44;
+  color: #ccc;
+  text-align: center;
+  padding: 30px;
+  font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <h1>RAVEN's</h1>
+  <div>
+    <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#music">Music</a>
+    <a href="#background">Background</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="profile">
+    <img src="profile.jpg" alt="u">
+    <span>˙⋆✮</span>
+  </div>
+
+  <h2>Franz Raven Caoili De Roxas</h2>
+  <p><em>“it is what it is.”</em></p>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2 class="section-title">infos
+  !</h2>
+  <div class="card">
+    <p><strong>Nickname:</strong> aben/maben/mav</p>
+    <p><strong>Age:</strong> 17 · Aquarius</p>
+    <p><strong>Loves:</strong> music, sports, photography, filming</p>
+    <p><strong>Hates:</strong> rude people, loud noises</p>
+
+  </div>
+</section>
+
+<!-- BACKGROUND -->
+<section id="background">
+  <h2 class="section-title">infos</h2>
+  <div class="card split">
+    <div>
+      <p>
+        I am passionate about sports, filming, and photography
+      </p>
+      <p>
+        I also love listening to music.</p>
+    </div>
+    <div>
+    
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <h2 class="section-title">fav !</h2>
+
+  <h3>photography</h3>
+  <div class="slider">
+    <div class="slide"><img src="drink1.jpg"><div class="caption">⋆˚꩜｡</div></div>
+    <div class="slide"><img src="drink2.jpg"><div class="caption">⋆˚꩜｡</div></div>
+    <div class="slide"><img src="drink3.jpg"><div class="caption">⋆˚꩜｡</div></div>
+    <div class="slide"><img src="drink4.jpg"><div class="caption">⋆˚꩜｡</div></div>
+  </div>
+</section>
+
+<!-- MUSIC -->
+<section id="music">
+  <h2 class="section-title">fav artists</h2>
+  <div class="card">
+    <p>Adie · Daniel Caesar · Rico Blanco · Rob</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  © 2026 · Raven’s Digital Space
+</footer>
+
+</body>
+</html>
